@@ -9,7 +9,7 @@ Here is our project roadmap:
 - [ ] Make sure the math works (accounting integration tests).
 - [ ] Tie up loose ends in the contract - last paranoia checks
 - [ ] Gas efficiency
-- [ ] Re-run security review.
+- [ ] One last read through before it's sent for security audit
 
 Smart contract code freeze
 
